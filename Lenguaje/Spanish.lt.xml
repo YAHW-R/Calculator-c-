@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Lenguage
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="./lenguajeXsd/Lenguage.xsd">
+    <Calculadora.xaml.cs>
+        <Content Id="0">
+            <Text>No se pudo cargar el historial\nTrate de revisar si borró el directorio que había configurado y cambiela</Text>
+        </Content>
+    </Calculadora.xaml.cs>
+    <Settings.xaml>
+        <Content Id="0">
+            <Text>Configuraciones</Text>
+        </Content>
+        <Content Id="1">
+            <Text>Tecla para el ANS</Text>
+        </Content>
+        <Content Id="2">
+            <Text>Tecla de borrar y cargar historial</Text>
+        </Content>
+        <Content Id="3">
+            <Text>Lenguages</Text>
+        </Content>
+        <Content Id="4">
+            <Text>Ingles</Text>
+        </Content>
+        <Content Id="5">
+            <Text>Español</Text>
+        </Content>
+        <Content Id="6">
+            <Text>Dirección del directorio a donde se guardara el historial</Text>
+        </Content>
+        <Content Id="7">
+            <Text>Dirección</Text>
+        </Content>
+    </Settings.xaml>
+    <Message.xaml>
+        <Content Id="0">
+            <Text>Presiona una tecla</Text>
+        </Content>
+        <Content Id="1">
+            <Text>Cancelar</Text>
+        </Content>
+    </Message.xaml>
+    <Message.xaml.cs>
+        <Content Id="0">
+            <Text>Por favor, presione la tecla que quiere que sea el ANS</Text>
+        </Content>
+        <Content Id="1">
+            <Text>Por favor, presione la tecla que quiere que sea el boton de eliminar y cargar el historial</Text>
+        </Content>
+    </Message.xaml.cs>
+</Lenguage>

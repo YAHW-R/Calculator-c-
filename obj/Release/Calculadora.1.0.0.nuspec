@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Calculadora</id>
+    <version>1.0.0</version>
+    <authors>Calculadora</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0">
+        <dependency id="Aspose.Cells" version="24.9.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WPF" />
+      </group>
+    </frameworkReferences>
+    <contentFiles>
+      <files include="any/net8.0-windows7.0/Calculadora.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\samys\source\repos\Calculadora\bin\Release\net8.0-windows\Calculadora.runtimeconfig.json" target="lib\net8.0-windows7.0\Calculadora.runtimeconfig.json" />
+    <file src="C:\Users\samys\source\repos\Calculadora\bin\Release\net8.0-windows\Calculadora.dll" target="lib\net8.0-windows7.0\Calculadora.dll" />
+    <file src="C:\Users\samys\source\repos\Calculadora\Calculadora.ico" target="content\Calculadora.ico" />
+    <file src="C:\Users\samys\source\repos\Calculadora\Calculadora.ico" target="contentFiles\any\net8.0-windows7.0\Calculadora.ico" />
+  </files>
+</package>

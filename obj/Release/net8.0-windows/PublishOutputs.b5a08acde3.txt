@@ -1,0 +1,7 @@
+C:\Calculadora\Lenguaje\English.lt.xml
+C:\Calculadora\Lenguaje\Spanish.lt.xml
+C:\Calculadora\Calculadora.exe
+C:\Calculadora\Calculadora.dll
+C:\Calculadora\Calculadora.deps.json
+C:\Calculadora\Calculadora.runtimeconfig.json
+C:\Calculadora\Calculadora.pdb

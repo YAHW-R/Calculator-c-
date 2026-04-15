@@ -1,0 +1,7 @@
+C:\Calculadora\Calculadora.pdb
+C:\Calculadora\D3DCompiler_47_cor3.dll
+C:\Calculadora\PenImc_cor3.dll
+C:\Calculadora\PresentationNative_cor3.dll
+C:\Calculadora\vcruntime140_cor3.dll
+C:\Calculadora\wpfgfx_cor3.dll
+C:\Calculadora\Calculadora.exe

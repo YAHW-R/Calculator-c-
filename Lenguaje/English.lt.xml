@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Lenguage
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="./lenguajeXsd/Lenguage.xsd">
+    <Calculadora.xaml.cs>
+        <Content Id="0">
+            <Text>Could not load the historial\nTry you to check if you closed the directory
+            configured and you change it</Text>
+        </Content>
+    </Calculadora.xaml.cs>
+
+    <Settings.xaml>
+        <Content Id="0">
+            <Text>Settings</Text>
+        </Content>
+        <Content Id="1">
+            <Text>ANS key</Text>
+        </Content>
+        <Content Id="2">
+            <Text>Key of delete and load historial</Text>
+        </Content>
+        <Content Id="3">
+            <Text>Lenguages</Text>
+        </Content>
+        <Content Id="4">
+            <Text>English</Text>
+        </Content>
+        <Content Id="5">
+            <Text>Spanish</Text>
+        </Content>
+        <Content Id="6">
+            <Text>Directory path for to save historial</Text>
+        </Content>
+        <Content Id="7">
+            <Text>Path</Text>
+        </Content>
+    </Settings.xaml>
+
+    <Message.xaml>
+        <Content Id="0">
+            <Text>Press a key</Text>
+        </Content>
+        <Content Id="1">
+            <Text>Cancel</Text>
+        </Content>
+    </Message.xaml>
+
+    <Message.xaml.cs>
+        <Content Id="0">
+            <Text>Please, press the key you want that be the ANS</Text>
+        </Content>
+        <Content Id="1">
+            <Text>Please, press the key you want that be the button for Delete and Load historial</Text>
+        </Content>
+    </Message.xaml.cs>
+</Lenguage>

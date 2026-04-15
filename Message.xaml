@@ -1,0 +1,30 @@
+﻿<Window x:Class="Calculadora.Message"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Calculadora"
+        mc:Ignorable="d"
+        Title="Press a Key" Height="200" Width="350" Background="{StaticResource BlackBlueBrush}" KeyDown="KeyDownFunction">
+    <StackPanel>
+        
+        <TextBlock x:Name="KeyTextBox" 
+                   Text="press key"
+                   HorizontalAlignment="Center"
+                   FontSize="12"
+                   TextWrapping="Wrap"
+                   Margin="20"
+                   Foreground="{StaticResource BeigeBrush}"/>
+        
+        <Button x:Name="cancel"
+                Width="100"
+                Height="40"
+                Margin="30"
+                Content="Cancel"
+                FontSize="20"
+                Click="Cancel"
+                HorizontalAlignment="Center"
+                Background="{StaticResource BlueBrush}"
+                Foreground="{StaticResource WhiteBrush}"/>
+    </StackPanel>
+</Window>

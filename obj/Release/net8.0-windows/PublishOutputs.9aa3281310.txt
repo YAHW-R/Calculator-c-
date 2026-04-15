@@ -1,0 +1,6 @@
+C:\Program Files\Calculadora\Calculadora.exe
+C:\Program Files\Calculadora\Calculadora.dll
+C:\Program Files\Calculadora\Calculadora.deps.json
+C:\Program Files\Calculadora\Calculadora.runtimeconfig.json
+C:\Program Files\Calculadora\Calculadora.pdb
+C:\Program Files\Calculadora\Aspose.Cells.dll

@@ -1,0 +1,98 @@
+﻿<Window x:Class="Calculadora.Settings"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Calculadora"
+        mc:Ignorable="d"
+        Title="Settings" Height="560" Width="560">
+    <StackPanel Background="{StaticResource BlackBlueBrush}" KeyDown="Save">
+        <TextBlock x:Name="TitleTB"
+                   Text="Settings"
+                   Foreground="{StaticResource BeigeBrush}"
+                   FontSize="42"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0 20"/>
+
+        <DockPanel Margin="0 15">
+            <Label x:Name="GetKeyLabel"
+                   Content="ANS Key"
+                   Foreground="{StaticResource BeigeBrush}"
+                   FontSize="26"
+                   Margin="10 10"/>
+
+            <Button x:Name="GetKeyANS"
+                    Width="100"
+                    Height="35"
+                    FontSize="15"
+                    HorizontalAlignment="Right"
+                    Style="{StaticResource buttonSpecial}"
+                    Click="GetAns"/>
+        </DockPanel>
+
+        <DockPanel Margin="0 15">
+            <Label x:Name="GetKeyDLoadLabel"
+                   Content="Delete and load Key"
+                   Foreground="{StaticResource BeigeBrush}"
+                   FontSize="26"
+                   Margin="10 10"/>
+
+            <Button x:Name="GetKeyDLoad"
+                    Width="100"
+                    Height="35"
+                    FontSize="15"
+                    HorizontalAlignment="Right"
+                    Style="{StaticResource buttonSpecial}"
+                    Click="GetDLoad"/>
+        </DockPanel>
+        <DockPanel Margin="0 15">
+            <Label x:Name="LenguageLabel"
+                   Content="Lenguage"
+                   Foreground="{StaticResource BeigeBrush}"
+                   FontSize="26"
+                   Margin="10 10"/>
+
+            <ComboBox x:Name="Lenguages"
+                      Width="100"
+                      Height="35"
+                      HorizontalAlignment="Right"
+                      Margin="10 10">
+                <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding LenguageName}" FontSize="18"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+            </ComboBox>
+        </DockPanel>
+        <DockPanel Margin="0 15">
+            <Label x:Name="PathToSaveLabel"
+                   Content="Path to save historial"
+                   Foreground="{StaticResource BeigeBrush}"
+                   FontSize="26"
+                   Margin="10 10"/>
+
+            <Button x:Name="GetPath"
+                    Width="100"
+                    Height="35"
+                    HorizontalAlignment="Right"
+                    Content="Exam"
+                    FontSize="20"
+                    Click="GetPathFunction"
+                    Style="{StaticResource buttonSpecial}"/>
+        </DockPanel>
+
+        <TextBox x:Name="PathInput"
+                 HorizontalAlignment="Stretch"
+                 Height="25"
+                 Margin="30 0"
+                 FontSize="18"
+                 Text="Path"
+                 Foreground="{StaticResource LigthBlackBrush}"
+                 Background="{StaticResource BeigeBrush}"
+                 GotFocus="GotFocusPath"/>
+
+    </StackPanel>
+</Window>

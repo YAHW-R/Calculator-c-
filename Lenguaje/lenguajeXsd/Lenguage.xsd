@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="Lenguage">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Calculadora.xaml" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Calculadora.xaml.cs" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Settings.xaml" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Settings.xaml.cs" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Message.xaml" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Message.xaml.cs" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Csv.cs" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="Config.cs" minOccurs="0" maxOccurs="1" />
+                <xs:element ref="JsonConfig.cs" minOccurs="0" maxOccurs="1" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Calculadora.xaml">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Calculadora.xaml.cs">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Settings.xaml">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Settings.xaml.cs">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Message.xaml">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Message.xaml.cs">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Csv.cs">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Config.cs">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="JsonConfig.cs">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Content" maxOccurs="unbounded" />
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Content">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element ref="Text" minOccurs="1" maxOccurs="1" />
+            </xs:sequence>
+            <xs:attribute ref="Id" use="required" />
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="Text" type="xs:string" />
+
+    <xs:attribute name="Id" type="xs:integer" />
+
+</xs:schema>

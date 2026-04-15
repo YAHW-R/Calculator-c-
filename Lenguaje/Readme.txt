@@ -1,0 +1,1 @@
+"C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\xsd.exe" "C:\Users\samys\source\repos\Calculadora\Lenguaje\lenguajeXsd\Lenguage.xsd" /c /outputdir:"C:\Users\samys\source\repos\Calculadora\Model"

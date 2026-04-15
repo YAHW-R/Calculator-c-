@@ -1,0 +1,9 @@
+﻿<Application x:Class="Calculadora.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Calculadora"
+             StartupUri="calculator.xaml">
+    <Application.Resources>
+        <ResourceDictionary Source="Style.xaml" />
+    </Application.Resources>
+</Application>
